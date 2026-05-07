@@ -25,7 +25,7 @@ const[ isLoading,setIsLoading]= useState(false)
       
       setIsLoading(true)
 
-         dispatch(userProgressEvent({action:"SUBSCRIPTION", userId:user._id})).then((action)=>{
+         dispatch(userProgressEvent({action:"SUBSCRIPTION"})).then((action)=>{
             if(action.payload?.status=== 200) {
                 setIsLoading(false);
                 setLock(false);

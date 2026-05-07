@@ -47,7 +47,7 @@ function Header(){
   
 
  <div className=" w-[36px] h-[36px] rounded-full cursor-pointer object-contain flex justify-center items-center" onClick={()=>navigate("/profile")} style={{backgroundColor:`${user?.avatar?.bgcolor}`}}>
-   <img src={`/avatar/${user?.avatar?.id}.svg`}  alt="avatar" className="w-7 h-7 object-contain"></img>
+   <img src={`https://images.happyexam.in/class10/avatars/${user?.avatar?.id}.svg`}  alt="avatar" className="w-7 h-7 object-contain"></img>
      </div>
 
       </div>

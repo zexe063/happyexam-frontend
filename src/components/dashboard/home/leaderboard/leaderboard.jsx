@@ -33,7 +33,7 @@ return (
  <div className=" relative w-[90%] h-[55px]  rounded-2xl  bg-[#f7f7f7] flex items-center justify-between px-6">
         
         <div className=" flex items-center gap-5">
-            <img className=" w-[48px] h-[48px] rounded-full inline-block"  src={`/avatar/${user?.avatar?.id}.svg`} style={{backgroundColor:`${user?.avatar?.bgcolor}`}} ></img>
+            <img className=" w-9 h-9 rounded-full inline-block"  src={`https://images.happyexam.in/class10/avatars/${user?.avatar?.id}.svg`} style={{backgroundColor:`${user?.avatar?.bgcolor}`}} ></img>
              <p className=" text-[#AfAfaf] font-medium tracking-wide text-[15px] ">{user?.first_name}</p>
         </div>
 

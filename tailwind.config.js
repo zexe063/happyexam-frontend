@@ -1,6 +1,4 @@
 
- import vector1 from "./public/Vector1.png"
-
 
 
 module.exports = {
@@ -16,7 +14,7 @@ gray: {
   A50: "#f7f3f3", 
   100:"#f2f2f2",
   A100: "#f1efef",  
-  B200: "#eeeded",    
+  B100: "#eeeded",    
   200 : "#e5e5e5",   
   300:  "#f7f7f7"
 },
@@ -65,9 +63,6 @@ green: {
   500: "#ffc107"
  },
  black:"#000c"
-
-
-
  },
 
 

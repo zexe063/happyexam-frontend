@@ -62,6 +62,7 @@ function Question(){
       setQuestionAnaylsisData] = useState({correct:0, wrong:0})
     const [isLevelLoading, setIsLevelLoading] = useState(false);
     const [correctRow, setCorrectRow]= useState(0);
+    console.log(question)
 
     const correctSound = new Howl({
       src:[correctAudio]
@@ -116,7 +117,7 @@ function Question(){
 
  // CHECK CORRECT ROW;
  setCorrectRow(0)
- const action = {action:"HEART-LOST", userId:user._id}
+ const action = {action:"HEART-LOST"}
   !user.isPremium && dispatch(userProgressEvent(action));
    
       
@@ -132,7 +133,7 @@ function Question(){
       if(questionIndex ===  questionData.length-1){
    setIsLevelLoading(true)
          dispatch(increaseHEP(+questionAnalysisData.correct*10))
-        const LevelCompletedData = {userId:user?._id, action:"LEVEL-COMPLETED", payload:{chapter_name:params.chapter_name,levelId:questionData[0]?.levelId, HEP:questionAnalysisData.correct*10}};
+        const LevelCompletedData = {action:"LEVEL-COMPLETED", payload:{chapter_name:params.chapter_name,levelId:questionData[0]?.levelId, HEP:questionAnalysisData.correct*10}};
        
 
           dispatch(userProgressEvent(LevelCompletedData)).then((action)=>{

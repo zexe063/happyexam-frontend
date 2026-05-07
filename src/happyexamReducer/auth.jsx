@@ -61,6 +61,7 @@ export const userProgressEvent = createAsyncThunk(
   }
 }
 )
+
 export const userProfile =  createAsyncThunk(
   "userProfile",
   async(userProfileData, {rejectWithValue})=>{

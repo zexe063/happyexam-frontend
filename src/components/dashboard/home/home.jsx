@@ -29,7 +29,7 @@ function Home(){
   const isUserVerified = useSelector((state)=>state.happyexam.isUserVerified);
   const recommendedChapter = useSelector((state)=>state.auth.user.recommendedChapter);
 
-   
+   console.log(user);
    useEffect(()=>{
       if(isUserVerified) return;
      dispatch(userVerify()).then(async(action)=>{

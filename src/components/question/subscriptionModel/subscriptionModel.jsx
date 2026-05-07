@@ -17,7 +17,7 @@ function SubscriptionModel(){
 
 
     function HandleRefill(){
-        const  action = {action:"HEART-REFILL", userId:user._id};
+        const  action = {action:"HEART-REFILL"};
         setIsLoading(true)
           dispatch(userProgressEvent(action)).then((res)=>{
             if(res?.payload?._id) {

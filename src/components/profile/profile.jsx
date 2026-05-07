@@ -65,7 +65,7 @@ const [id, setId] = useState(0);
 
        <button className="w-[40px] h-[36px] rounded-xl shadow-btn-grey border-[2px] border-solid border-gray-200 bg-white  absolute right-3 top-2 flex justify-center items-center" onClick={()=>navigate("/avatar")}><MdEdit size={21}></MdEdit></button>
 
-      <img src={`/avatar/${user?.avatar?.id}.svg`} ></img>
+      <img src={`https://images.happyexam.in/class10/avatars/${user?.avatar?.id}.svg`} width={150} height={150} lazy="loading"></img >
         </div>
 
         <div className=" font-Nunito text-base self-start border-b-[2px] border-solid border-gray-200 w-[90%] p-2 py-4 ml-4">
