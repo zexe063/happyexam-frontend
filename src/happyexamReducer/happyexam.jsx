@@ -6,17 +6,17 @@ import axios from "../config/axiosInstance"
 
 
 
-
 export const getCourse = createAsyncThunk(
   "getCourse",
-  async({class_name}, {rejectWithValue})=>{
-   try{
-     const CourseData = await axios.get(`/course/${class_name}`)
-    return CourseData
-   }catch(err){
-     return  rejectWithValue(err);
-   }
-
+  async({classId}, {rejectWithValue})=>{
+    
+    try{
+    const response = await axios.get(`/course/${classId}`)
+      return response;
+    }
+    catch(err){
+      return rejectWithValue(err);
+    }
   }
 )
 

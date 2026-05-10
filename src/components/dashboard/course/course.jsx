@@ -28,8 +28,7 @@ function Course(){
   
     useEffect(()=>{
         if(!location?.state?.isClick){
-          dispatch(getCourse(params))
-      ;
+          dispatch(getCourse({classId:params.class_name}));
         }
     },[])
 

@@ -29,7 +29,6 @@ function Home(){
   const isUserVerified = useSelector((state)=>state.happyexam.isUserVerified);
   const recommendedChapter = useSelector((state)=>state.auth.user.recommendedChapter);
 
-   console.log(user);
    useEffect(()=>{
       if(isUserVerified) return;
      dispatch(userVerify()).then(async(action)=>{
@@ -42,8 +41,10 @@ function Home(){
   
    },[])
 
+   
+
     function NavigateChapter(){
-  dispatch(getCourse({classId:params.classId}))
+  dispatch(getCourse({classId:params.class_name}));
  navigate(`/course/${params.class_name}`, {state:{isClick:true}})
     return;
 
