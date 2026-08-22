@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { useLocation, useNavigate, useParams } from "react-router-dom";
+import { data, useLocation, useNavigate, useParams } from "react-router-dom";
 import { persistor } from "@/main";
 import LottieLoading from "@/loading/loading";
 
@@ -40,6 +40,7 @@ function Level() {
             })
         }
     },[])
+
 
 
     function navigateQuestion(level_number) {
