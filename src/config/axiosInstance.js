@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const axiosInstance = axios.create({
-  baseURL: "https://api.happyexam.in/:",
+  baseURL: "https://api.happyexam.in/v1/",
   headers: {
     "x-client-type": "web",
   },
